@@ -3,7 +3,7 @@ on: push
 jobs:
   test:
     runs-on: ubuntu-24.04
-    container: apfsds/ubuntu24.04-ros2:latest
+    container: apfsds9/ubuntu24.04-ros2:latest
     steps:
       - uses: actions/checkout@v3
       - name: build and test
